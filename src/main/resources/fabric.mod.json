@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "purpur_chunk_cache",
+  "version": "1.1.0",
+  "name": "Purpur Chunk Cache Client",
+  "description": "Purpur materialized chunk cache client with live bandwidth and savings statistics.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org.purpurmc.purpur.chunkcache.client.PurpurChunkCacheClient"
+    ]
+  },
+  "mixins": [
+    "purpur-chunk-cache-client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "=1.21.11",
+    "fabric-api": ">=0.141.4+1.21.11"
+  }
+}
